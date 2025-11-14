@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AC1</title>
+     <link rel="icon" type="image/x-icon" href="./logo/Logo_last.png">
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .container {
+            max-width: 1500px;
+            /* margin: 1rem 2rem; */
+            padding: 1rem 2rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 90%;
+        }
+        h2{
+            font-family: Comic Sans MS;
+        }
+    </style>
+</head>
+
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    
+    <h1 class="text-center mt-2">Encapsulation</h1>
+    <div class="container mt-3">
+    <h2 style="text-align: center;color: rgb(233, 101, 25)"><u>ENCAPSULATION</u></h2>
+    <br>
+    <p>
+        <b>Encapsulation</b> is the way of bundling (attributes)data and methods into a single unit(class) and restricting its access from outside the class.It is one of the core principles of Object-Oriented Programming. 
+<br><br><b>Advantages of Encapsulation:</b>
+
+    </p>
+    <ul style="font-size: 1.4rem;">
+        <li>It protects sensitive information</li>
+        <li>It prevents accidental change or misuse of data</li>
+        <li>It keeps code organized by grouping related data and methods together</li>
+    </ul>
+    <img src="./images/1.png" width="30%" alt="">
+    <p>
+        In Python, data and methods are referred to as <b>members</b> of a class. We can categorize them into 2 categories:
+    </p>
+    <ul style="font-size: 1.4rem;">
+        <li>Public</li>
+        <li>Private</li>
+    </ul>
+    <br>
+    <h2 style="text-align: center;color: rgb(233, 101, 25)"><u>PUBLIC MEMBERS</u></h2>
+    <br>
+    <p>
+        <b>Public Members</b> are the attributes and methods that can be accessed and modified both inside and outside the class. 
+        <br><br>Let’s create a class to understand this concept in action:
+        <br><img src="./images/2.png" width="28%" alt="">
+        <br><br>Here, we have defined an ATM class. entered_pin and keypad(pin) are public members.
+    </p>
+    <br>
+    <h2 style="text-align: center;color: rgb(233, 101, 25)"><u>PRIVATE MEMBERS</u></h2>
+    <br>
+       <p>
+        <b>Private</b> members are the attributes and methods that are meant to be accessed and modified only inside the class. To create private members, one can add two underscores before their name.
+        <br><br><b><u>Syntax:</u></b>
+        <br><br><b>Private Attribute</b>
+       </p>
+       <pre style="font-size: 1.4rem;">
+<code>class ClassName:
+    def __init__(self):
+        self.__atribute1=”Private Attribute”</code></pre>
+       <p>
+        <b>Private Method</b>
+       </p>
+       <pre>
+<code style="font-size: 1.4rem;">class ClassName:
+    def __method1(self):
+        print(“This is a private method”)</code></pre>
+       <p>
+        Let’s try to understand this code with code.
+        <br><img src="./images/3.png" width="28%" alt=""><br><br>
+        In this code, we have __actual_pin as a private member.
+        <br><br><img src="./images/4.png" width="50%" alt=""><br><br>
+        When we try to access __actual_pin outside the class it gives an attribute error since it is a private attribute and can only be accessed or modified within the class.
+        <br><br>Let’s create a verify() method in the class that checks if the entered pin is the same as the actual pin and call it using the atm object.
+        <br><br><img src="./images/5.png" width="35%" alt=""><br><br>
+        Here in this code, we can access the  __actual_pin attribute within the class but we can’t access it outside the class.
+        <br><br>But ideally, we as users don’t have access to the mechanism that the ATM uses to check if the entered PIN is the same as the actual PIN. So let’s make the verify() method a private method.
+        <br><br><img src="./images/6.png" width="50%" alt="">
+        <br><br>Here, we have added 2 underscores before verify() to make it a private method. Now when we try to call it outside the class we get an error.
+        <br><br>
+
+
+        Let’s create another method in class named check() that would behave like the enter key we press after entering the pin and this would call the verify() method to check if the entered pin and actual pin are the same.
+        
+       </p><br>
+       <img src="./images/7.png" width="45%" alt=""><br><br><br>
+       <!-- <br><br><h2 style="text-align: center;color: rgb(233, 101, 25)">__str__() Function</h2>
+       <br><img src="./images/8.png" width="35%" style="text-align: center;" alt=""><br><p>
+        <br>This is the default string representation of an object in Python, which shows the memory address where the object is stored. We won’t go into much detail about this right now, but wouldn’t it be much better if a more user-friendly output were displayed when you print an object?
+
+<br><br>This is where the __str__ (2 underscores at the beginning and end)function comes into role!
+<br><br><b>__str__ ()</b> is a special function that allows us to decide how our object should look when we print it. It is useful for debugging and user-friendly object representation.
+<br><br><b>Syntax:</b>
+
+       </p>
+       <code style="font-size: 1.4rem;">
+        <pre>
+class ClassName:
+    def __str__(self):
+        return “The message you wish to show when you print the object.”
+        </pre>
+
+       </code>
+       <p>
+        Let’s see how to use it.
+       </p>
+       <img src="./images/9.png" width="40%" alt=""> -->
+
+
+
+        
+
+    </div>
+
+        <!-- Modals -->
+        
+        
+        
+
+     <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
